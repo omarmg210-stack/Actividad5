@@ -9,3 +9,10 @@ class SistemaBiblioteca:
 
     def listar_libros(self):
         return self.libros
+
+    def agregar_autor(self, nombre):
+        self.autores.append(nombre)
+        return f"Autor '{nombre}' registrado."
+
+    def listar_autores(self):
+        return self.autores
